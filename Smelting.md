@@ -1,0 +1,1 @@
+(insert smelting method pictures)
